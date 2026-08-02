@@ -1,6 +1,6 @@
 # Hi, I'm Joanna 👋
 
-## Aspiring Data Analyst
+## Aspiring Data Analyst | SQL • Python • Power BI
 
 I am building my skills in data analytics through hands-on projects using SQL, Python, Pandas, and Power BI. I enjoy turning raw data into insights that help answer business questions.
 
@@ -14,6 +14,13 @@ I am building my skills in data analytics through hands-on projects using SQL, P
 * Data Visualization
 * Power BI
 * GitHub
+
+## Currently Learning
+
+- Advanced SQL queries and database analysis
+- Power BI dashboard development
+- Data storytelling and business insights
+- Building real-world analytics projects
 
 ## Portfolio Projects
 
@@ -62,6 +69,10 @@ Repository:
 ## Goals
 
 I am continuing to grow my data analytics skills and am seeking opportunities where I can apply SQL, Python, and visualization skills to solve real business problems.
+
+## Connect With Me
+
+- GitHub: https://github.com/joannaballan7-cell
 
 ---
 
