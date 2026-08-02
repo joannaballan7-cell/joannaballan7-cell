@@ -24,7 +24,7 @@ I am building my skills in data analytics through hands-on projects using SQL, P
 Analyzed employee data to answer business questions using SQL queries, filtering, aggregations, and grouping techniques.
 
 Repository:
-employee-sql-analysis
+[employee-sql-analysis](https://github.com/joannaballan7-cell/employee-sql-analysis)
 
 ---
 
