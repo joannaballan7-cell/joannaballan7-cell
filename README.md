@@ -46,7 +46,7 @@ Repository:
 Analyzed customer churn patterns to identify factors affecting retention, including contract type, payment method, and customer tenure.
 
 Repository:
-customer-churn-analysis
+[customer-churn-analysis](https://github.com/joannaballan7-cell/customer-churn-analysis)
 
 ---
 
