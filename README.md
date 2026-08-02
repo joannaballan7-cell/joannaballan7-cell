@@ -35,7 +35,7 @@ Repository:
 Performed exploratory data analysis on retail sales data and created visualizations to identify sales trends and product performance.
 
 Repository:
-retail-sales-python-analysis
+[retail-sales-python-analysis](https://github.com/joannaballan7-cell/retail-sales-python-analysis)
 
 ---
 
