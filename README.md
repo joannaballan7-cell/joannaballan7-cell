@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Joanna 👋
 
-<!--
-**joannaballan7-cell/joannaballan7-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am building my skills in data analytics through hands-on projects using SQL, Python, Pandas, and Power BI. I enjoy turning raw data into insights that help answer business questions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* SQL (MySQL)
+* Python
+* Pandas
+* Data Cleaning
+* Exploratory Data Analysis
+* Data Visualization
+* Power BI
+* GitHub
+
+## Portfolio Projects
+
+### 📊 Employee SQL Analysis
+
+**Tools:** MySQL, SQL, GitHub
+
+Analyzed employee data to answer business questions using SQL queries, filtering, aggregations, and grouping techniques.
+
+Repository:
+employee-sql-analysis
+
+---
+
+### 📈 Retail Sales Analysis
+
+**Tools:** Python, Pandas, Matplotlib
+
+Performed exploratory data analysis on retail sales data and created visualizations to identify sales trends and product performance.
+
+Repository:
+retail-sales-python-analysis
+
+---
+
+### 📉 Customer Churn Analysis
+
+**Tools:** Python, Pandas, Matplotlib
+
+Analyzed customer churn patterns to identify factors affecting retention, including contract type, payment method, and customer tenure.
+
+Repository:
+customer-churn-analysis
+
+---
+
+### 📊 Sales Performance Dashboard
+
+**Tools:** Power BI
+
+Built an interactive dashboard analyzing sales performance by region, product, and time trends.
+
+## Goals
+
+I am continuing to grow my data analytics skills and am seeking opportunities where I can apply SQL, Python, and visualization skills to solve real business problems.
+
+---
+
+Thank you for visiting my portfolio!
