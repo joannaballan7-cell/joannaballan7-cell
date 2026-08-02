@@ -64,7 +64,7 @@ Repository:
 Built an interactive dashboard analyzing sales performance by region, product, and time trends.
 
 Repository:
-[sales-performance-dashboard](https://github.com/joannaballan7-cell/sales-performance-dashboard/blob/main/README.md)
+[sales-performance-dashboard](https://github.com/joannaballan7-cell/sales-performance-dashboard)
 
 ## Goals
 
