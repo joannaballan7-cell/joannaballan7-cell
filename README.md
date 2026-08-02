@@ -56,6 +56,9 @@ Repository:
 
 Built an interactive dashboard analyzing sales performance by region, product, and time trends.
 
+Repository:
+[sales-performance-dashboard](https://github.com/joannaballan7-cell/sales-performance-dashboard/blob/main/README.md)
+
 ## Goals
 
 I am continuing to grow my data analytics skills and am seeking opportunities where I can apply SQL, Python, and visualization skills to solve real business problems.
